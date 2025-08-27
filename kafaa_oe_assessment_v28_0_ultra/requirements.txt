@@ -1,0 +1,29 @@
+
+streamlit>=1.36.0
+pandas
+numpy
+plotly
+python-pptx
+pillow
+pyyaml
+requests
+openai>=1.0.0
+faiss-cpu
+kaleido
+reportlab
+
+
+# --- AI Core (optional; install what you need) ---
+llama-index>=0.10.70 ; python_version >= "3.9"
+weaviate-client>=4.6.6 ; python_version >= "3.9"
+qdrant-client>=1.9.1 ; python_version >= "3.9"
+pinecone-client>=4.0.0 ; python_version >= "3.9"
+ragas>=0.1.9 ; python_version >= "3.9"
+ultralytics>=8.2.0 ; python_version >= "3.9"     # YOLOv10
+groundingdino-pytorch ; python_version >= "3.9"  # may require CUDA-capable env
+segment-anything ; python_version >= "3.9"
+pm4py ; python_version >= "3.9"
+faster-whisper>=1.0.0 ; python_version >= "3.9"
+statsforecast>=1.7.4 ; python_version >= "3.9"
+merlion-ml ; python_version >= "3.9"
+ruptures ; python_version >= "3.9"
